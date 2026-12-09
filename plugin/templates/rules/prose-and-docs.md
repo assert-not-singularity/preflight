@@ -72,10 +72,9 @@ and it explains any term it cannot avoid. It never uses simpler English than the
 - Active voice, present tense. No marketing language ("powerful", "cutting-edge", "seamless").
 - Short paragraphs (3–5 lines). Tables for structured information; code blocks only when they
   carry their weight.
-- Write for a fluent, expert reader who may not be a native speaker: complete, connected
-  sentences, precise terms, and the point first. Each sentence carries one main claim and at most
-  one subordinate clause; split a sentence that stacks clauses or compresses an aside into it. Do
-  not simplify the language either: the register is that of a good scientific paper or thesis.
+- Write for a fluent, expert reader who may not be a native speaker, in the register of a good
+  scientific paper or thesis. Two failures are common: sentences that stack clauses or compress an
+  aside into them, and simplified, choppy English. Reread the text as that reader would.
 
 ## Diagrams and visuals support text
 
