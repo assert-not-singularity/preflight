@@ -15,7 +15,7 @@ they haven't looked at this in a while.
   hasn't looked at it in a while can follow. A reader asking "what does this mean in plain
   language?" means the framing was missing, not that more detail was needed.
 - **Readable, not simplified.** Write for a fluent expert who may not be a native speaker:
-  complete sentences with one main claim each, no clause stacked inside another, no aside
+  complete sentences, each with one main claim and at most one subordinate clause, and no aside
   compressed into a sentence. "Plain language" in an opening means less detail and no
   unexplained jargon, not simplified English; the register is that of a good scientific paper or
   thesis.
