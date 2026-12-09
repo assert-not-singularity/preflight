@@ -57,6 +57,16 @@ How any Markdown in the repo should read — commit messages, PR bodies, READMEs
   target method or field that doesn't exist yet (per the exception above) isn't a fabrication —
   it's the document specifying what to build.
 
+## From broad to detailed
+
+A text opens broad and narrows as it goes: first what it is about and its conclusion, then the main
+points, then the detail, evidence and edge cases. A reader who stops after the first paragraph still
+has the gist. The same arc applies within a long section, and to issues, PR bodies and comments as
+much as to documents. The `technical-writer` persona, where installed, applies it to whole documents.
+
+The opening is plain in content, not in language: it uses fewer specialised terms and less detail,
+and it explains any term it cannot avoid. It never uses simpler English than the rest of the text.
+
 ## Voice
 
 - Active voice, present tense. No marketing language ("powerful", "cutting-edge", "seamless").

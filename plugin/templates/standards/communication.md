@@ -16,8 +16,9 @@ they haven't looked at this in a while.
   language?" means the framing was missing, not that more detail was needed.
 - **Readable, not simplified.** Write for a fluent expert who may not be a native speaker:
   complete sentences with one main claim each, no clause stacked inside another, no aside
-  compressed into a sentence. "Plain language" means no unexplained jargon, not simplified
-  English; the register is that of a good scientific paper or thesis.
+  compressed into a sentence. "Plain language" in an opening means less detail and no
+  unexplained jargon, not simplified English; the register is that of a good scientific paper or
+  thesis.
 - **Check the interpretation before building on it; re-anchor on every switch.** Most confusion
   isn't a topic change — it's a reply built on a confident reading of the user's words, or of how
   their system works, that was wrong, so they have to say "I meant…" or "not really." When their
