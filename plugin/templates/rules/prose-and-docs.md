@@ -62,6 +62,10 @@ How any Markdown in the repo should read — commit messages, PR bodies, READMEs
 - Active voice, present tense. No marketing language ("powerful", "cutting-edge", "seamless").
 - Short paragraphs (3–5 lines). Tables for structured information; code blocks only when they
   carry their weight.
+- Write for a fluent, expert reader who may not be a native speaker: complete, connected
+  sentences, precise terms, and the point first. Each sentence carries one main claim and at most
+  one subordinate clause; split a sentence that stacks clauses or compresses an aside into it. Do
+  not simplify the language either: the register is that of a good scientific paper or thesis.
 
 ## Diagrams and visuals support text
 
